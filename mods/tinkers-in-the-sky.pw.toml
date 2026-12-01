@@ -1,0 +1,13 @@
+name = "Tinkers' in the Sky"
+filename = "Tinkers' in the Sky-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9a94b2f23ba9b4d2139743e04d83bb875ac40488"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2543751
+project-id = 274886

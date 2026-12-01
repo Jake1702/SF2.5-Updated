@@ -1293,6 +1293,10 @@ file = "config/excompressum.cfg"
 hash = "b0be4a75a32c53658392b3aae95c68ec2ccfb17a6f4a3f90d63e3ca35bbd86fc"
 
 [[files]]
+file = "config/falsetweaks.cfg"
+hash = "77d6a419961f2a952f2e5a8c4e6ea68aae2b8f68a18c36c97000d6509ed5908e"
+
+[[files]]
 file = "config/fastcraft.ini"
 hash = "e5feae520d595984b0914a2bf7c34b35728ce00ac0e71b9a5e74bf9bad7d5aac"
 
@@ -1558,7 +1562,7 @@ metafile = true
 
 [[files]]
 file = "mods/angellib.pw.toml"
-hash = "b2e8b52c2ab08cc5c488e246b6415dd36bd9d591ca73c51d8691d5ed36ea12d5"
+hash = "c25f573228c31582a9fc1de64b60a769bd703d5f59245f0a257ad56c65c96fa5"
 metafile = true
 
 [[files]]
@@ -1819,6 +1823,11 @@ metafile = true
 [[files]]
 file = "mods/extratic.pw.toml"
 hash = "33af2193e7aa0646d3424b5b790041d077fcd843cc9f1163251e4fce503e8826"
+metafile = true
+
+[[files]]
+file = "mods/falsetweaks.pw.toml"
+hash = "ac064d6135efc42d7597dc82d6c3ca39ef84f34975e0fc4c879a2974a2f47bd7"
 metafile = true
 
 [[files]]
@@ -2177,6 +2186,11 @@ hash = "84d6c651df21a80af730bd6830c1b8ed6210934741e070d4f2b92824706d1ee1"
 metafile = true
 
 [[files]]
+file = "mods/swansong.pw.toml"
+hash = "5d8c76f36249e9a338a23756ef088bd5c50b734f36809624f81817495e9a9f45"
+metafile = true
+
+[[files]]
 file = "mods/sync.pw.toml"
 hash = "cb82676e111ddf15d05701b14895c46d84d211af75ab443a116be062bb129c16"
 metafile = true
@@ -2242,6 +2256,11 @@ hash = "9ade8f4fba2e386492d6d1dab3f1f7db6caa6da48fcee25e4fff385e7e86ab8d"
 metafile = true
 
 [[files]]
+file = "mods/tinkers-in-the-sky.pw.toml"
+hash = "859471dd624f938b7f0a806e9986b8bbcebbb2fb6f305d1e095d04fc983c84d8"
+metafile = true
+
+[[files]]
 file = "mods/translocators.pw.toml"
 hash = "de7ecd9c08bcc1fe169a64b61caabb3bf880af85241b2572cc36d4e2dfcee847"
 metafile = true
@@ -2273,7 +2292,7 @@ metafile = true
 
 [[files]]
 file = "mods/wawel-auth.pw.toml"
-hash = "54e32063f85938438bd2c0e1f78e9746c27385e2d065f232618e4b944194ac9f"
+hash = "1db1af4754a8651cb776d0e92f4b8151fac0da1f2a4f454d080b04a477a2cecf"
 metafile = true
 
 [[files]]

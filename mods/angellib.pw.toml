@@ -1,8 +1,13 @@
-name = "angellib"
-filename = "angellib-1.0.3.jar"
+name = "AngelLib"
+filename = "angellib-1.0.4.jar"
 side = "both"
 
 [download]
-url = "https://github.com/AngelicIndustries/AngelLib/releases/download/1.0.3/angellib-1.0.3.jar"
-hash-format = "sha256"
-hash = "c6340a5e33941517916af57a3fbab05e913c5bf0d92c7c38d6dc29b9972d7900"
+url = "https://cdn.modrinth.com/data/gicMzKg1/versions/YyclunO5/angellib-1.0.4.jar"
+hash-format = "sha512"
+hash = "2cde3e05cbc7c3ec3a8f703ca4c4fcc233d88d56897a707c9c34d76aa0df21c667d5cfd4a22747507a4480c74985513b8e3fd3bdd9c86c46ba6ae449ffca65a1"
+
+[update]
+[update.modrinth]
+mod-id = "gicMzKg1"
+version = "YyclunO5"

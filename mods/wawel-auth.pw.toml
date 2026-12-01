@@ -1,8 +1,13 @@
-name = "wawel-auth"
-filename = "wawelauth-85a6c43-snapshot.jar"
+name = "Wawel Auth"
+filename = "wawelauth-1.0.6.jar"
 side = "both"
 
 [download]
-url = "https://github.com/AngelicIndustries/WawelAuth/releases/download/85a6c43-snapshot/wawelauth-85a6c43-snapshot.jar"
-hash-format = "sha256"
-hash = "1fdc593a6b4046a824f5ffc20ac7d846c7d70cedcd555a4d5e9c865b1b687f97"
+url = "https://cdn.modrinth.com/data/LncX1fVM/versions/6IQVFdzl/wawelauth-1.0.6.jar"
+hash-format = "sha512"
+hash = "1d33bc68157212d645d91a2b90e7673d4c3007505cb765406cfdf10d826861ca2e925965eb596068055525e46139abc7eb7f362587ede31fce7917570eedddf5"
+
+[update]
+[update.modrinth]
+mod-id = "LncX1fVM"
+version = "6IQVFdzl"
