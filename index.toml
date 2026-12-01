@@ -2126,6 +2126,11 @@ hash = "bfb49b781721351f1246ede1689e1381e7d7601874f35cdde7db3de5a9314285"
 metafile = true
 
 [[files]]
+file = "mods/salamander.pw.toml"
+hash = "b6bd3eaa556347a72499cbe9ec753dc73f0adb5bc1e2cdf605ef18399f91454d"
+metafile = true
+
+[[files]]
 file = "mods/serverutilities-gtnh.pw.toml"
 hash = "c75e4dbea130364c9c377e26bad17ef85204be2d6e9f62a8adf145cbe16ceb33"
 metafile = true
@@ -2138,11 +2143,6 @@ metafile = true
 [[files]]
 file = "mods/simplelabels.pw.toml"
 hash = "cb8e926c6a1fc746998cf5b402ee481e1efebae07cdeb85bdff6c61be82a0d7d"
-metafile = true
-
-[[files]]
-file = "mods/simpleskinbackport.pw.toml"
-hash = "942113e72b9cb67d988535758f84fa48940e4b7095bcfd4ddb870ceeed3b264a"
 metafile = true
 
 [[files]]

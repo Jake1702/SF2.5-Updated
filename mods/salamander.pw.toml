@@ -1,0 +1,13 @@
+name = "Salamander"
+filename = "salamander-0.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1fb5509510e0dd44d39c96b93e3fbbb1299c4276"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9828205
+project-id = 1800823
