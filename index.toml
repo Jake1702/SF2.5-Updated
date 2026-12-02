@@ -406,7 +406,7 @@ hash = "7cfd8469ff645bd63ad7d0dd74433e8e944f59d40af7cba51748b5e009b42dd2"
 
 [[files]]
 file = "config/Botania.cfg"
-hash = "29fbdf6a2a0ae818822f8541de496b24a26bf43f1b9fc70f4d4771bb43033f60"
+hash = "ddad6266b28801c6bc3fad07a91cf88375eac5bdb5f9639403cab137fc0128b7"
 
 [[files]]
 file = "config/CarpentersBlocks.cfg"
