@@ -2072,7 +2072,7 @@ metafile = true
 
 [[files]]
 file = "mods/opencomputers.pw.toml"
-hash = "3a4d263c68f7ca71f4d61efae713b6e13a097c9652da99d5d8199af4d49661f5"
+hash = "6c47ef89df9573dd6fe80710d685d6438c37d143e29f04b8bcce58e744e5e46e"
 metafile = true
 
 [[files]]
@@ -2188,11 +2188,6 @@ metafile = true
 [[files]]
 file = "mods/subheads.pw.toml"
 hash = "84d6c651df21a80af730bd6830c1b8ed6210934741e070d4f2b92824706d1ee1"
-metafile = true
-
-[[files]]
-file = "mods/swansong.pw.toml"
-hash = "5d8c76f36249e9a338a23756ef088bd5c50b734f36809624f81817495e9a9f45"
 metafile = true
 
 [[files]]
