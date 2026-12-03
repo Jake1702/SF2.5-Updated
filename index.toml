@@ -2072,7 +2072,7 @@ metafile = true
 
 [[files]]
 file = "mods/opencomputers.pw.toml"
-hash = "6c47ef89df9573dd6fe80710d685d6438c37d143e29f04b8bcce58e744e5e46e"
+hash = "e64145ff0e666948b01b9217b5dc97cb5bfbe918ea3494d6c3df8d51cf225483"
 metafile = true
 
 [[files]]
