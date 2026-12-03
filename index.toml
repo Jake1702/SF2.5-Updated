@@ -2071,6 +2071,11 @@ hash = "1c30ec07df40fa58ea5ec616f0b0d3a31049638d32f8ba643654c011befd8273"
 metafile = true
 
 [[files]]
+file = "mods/opencomputers.pw.toml"
+hash = "3a4d263c68f7ca71f4d61efae713b6e13a097c9652da99d5d8199af4d49661f5"
+metafile = true
+
+[[files]]
 file = "mods/openmodslib.pw.toml"
 hash = "d9abdd85e32162f7f47188556f750b143f19be2884aeb97c9b0a05ed5f882ad8"
 metafile = true
